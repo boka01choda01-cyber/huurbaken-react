@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 64" fill="none">
+  <!-- Mark -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#0B2B26"/>
+  <rect x="4.5" y="4.5" width="55" height="55" rx="11.5" stroke="#1E5248" stroke-width="1"/>
+  <path d="M22 14L17 10M42 14L47 10M32 9V6" stroke="#F2B863" stroke-width="2" stroke-linecap="round" opacity="0.85"/>
+  <path d="M14 31L26 20" stroke="#F7F5F0" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M50 31L38 20" stroke="#F7F5F0" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M19 27V48M45 27V48M19 37.5H45" stroke="#F7F5F0" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M14 48H50" stroke="#D98A2B" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M32 12L37.5 19.5L32 27L26.5 19.5L32 12Z" fill="#D98A2B"/>
+  <path d="M32 15.5L34.8 19.5L32 23.5L29.2 19.5L32 15.5Z" fill="#FCE0A6"/>
+  <!-- Wordmark -->
+  <text x="78" y="39" fill="#0B2B26" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700" letter-spacing="-0.6">Huurbaken</text>
+  <text x="79" y="53" fill="#52605C" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="600" letter-spacing="2.4">DIRECT VASTGOED AANKOOP</text>
+</svg>
